@@ -45,8 +45,6 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
-<img width="1483" height="1061" alt="Technical Drawing with Updated Title Block" src="https://github.com/user-attachments/assets/f1880fe4-2c10-425c-a8ef-ee8fd337bdf2" />
-
 
 ## RESULT
 Thus the given sketch is drawn and drafted using fusion 360 tool.
